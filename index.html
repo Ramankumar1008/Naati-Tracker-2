@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAATI Preparation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>NAATI Preparation</h1>
+    
+    <div class="stats">
+      <p><strong>Today's Date:</strong> <span id="todayDate"></span></p>
+      <p><strong>Target per Day:</strong> 2</p>
+      <p><strong>Total Target:</strong> 30</p>
+      <p><strong>Sessions Completed till Date:</strong> <span id="sessionsCompleted">0</span></p>
+      <p><strong>Remaining Target:</strong> <span id="remainingTarget">30</span></p>
+      <p><strong>Number of Sessions Added:</strong> <span id="numberOfSessions">0</span></p>
+      <p><strong>Exam Target Date:</strong> 15 Oct 2025</p>
+      <p><strong>Days Remaining:</strong> <span id="daysRemaining"></span></p>
+    </div>
+
+    <form id="sessionForm">
+      <label for="sessionDate">Session Date:</label>
+      <input type="date" id="sessionDate" required>
+      
+      <label for="sessionCount">Sessions Completed:</label>
+      <input type="number" id="sessionCount" min="1" required>
+      
+      <button type="submit">Add Session</button>
+    </form>
+
+    <h2>Sessions Log</h2>
+    <ul id="sessionList"></ul>
+
+    <button id="clearAll">Clear All Data</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
